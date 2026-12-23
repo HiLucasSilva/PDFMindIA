@@ -1,0 +1,46 @@
+
+# ========================================
+# PYTHON / BACKEND
+# ========================================
+
+backend/.venv/
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/.env
+
+# Banco de dados
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Arquivos PDF enviados
+backend/storage/documents/
+
+# Banco vetorial ChromaDB
+backend/storage/chroma/
+
+# ========================================
+# NODE / FRONTEND
+# ========================================
+
+frontend/node_modules/
+frontend/dist/
+
+# ========================================
+# AMBIENTE
+# ========================================
+
+.env
+.env.*
+
+# Permite publicar o exemplo de configuração
+!.env.example
+
+# ========================================
+# EDITORES E SISTEMA
+# ========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
