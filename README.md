@@ -1,5 +1,16 @@
 # PDFMindIA
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-6C47FF?style=for-the-badge)
+
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-orange?style=for-the-badge)
+
 **Transformando documentos em conhecimento com Inteligência Artificial.**
 
 O PDFMindIA é uma aplicação Full Stack desenvolvida para facilitar a análise e compreensão de documentos PDF por meio de Inteligência Artificial Generativa.
