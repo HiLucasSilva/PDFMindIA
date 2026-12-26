@@ -6,6 +6,20 @@ O PDFMindIA é uma aplicação Full Stack desenvolvida para facilitar a análise
 
 A plataforma permite enviar documentos, gerar resumos automáticos e conversar com o conteúdo utilizando perguntas em linguagem natural. Para isso, combina modelos de IA com a arquitetura **Retrieval-Augmented Generation (RAG)**, recuperando informações relevantes diretamente dos documentos.
 
+## Demonstração da aplicação
+
+### Tela inicial
+
+Interface principal com envio de documentos, funcionalidades e acesso ao histórico.
+
+![Tela inicial do PDFMindIA](docs/images/home.png)
+
+### Análise de documentos com IA
+
+Visualização integrada do PDF e assistente inteligente para perguntas contextualizadas sobre o documento.
+
+![Análise de documentos com IA](docs/images/document-analysis.png)
+
 ## Funcionalidades
 
 - **Upload de documentos:** envio de arquivos PDF com validação de formato e tamanho.
@@ -56,6 +70,11 @@ PDFMindIA/
 │   │   └── App.tsx
 │   ├── package.json
 │   └── index.html
+│
+├── docs/
+│   └── images/
+│       ├── home.png
+│       └── document-analysis.png
 │
 ├── .gitignore
 └── README.md
@@ -134,7 +153,9 @@ OLLAMA_BASE_URL=http://localhost:11434
 OLLAMA_MODEL=llama3.2:latest
 ```
 
-A chave do Gemini pode ser obtida no Google AI Studio.
+A chave do Gemini pode ser obtida no [Google AI Studio](https://aistudio.google.com/).
+
+**Importante:** mantenha suas chaves de API privadas e nunca publique o arquivo `.env`.
 
 ### 3. Configurar os modelos locais
 
@@ -162,7 +183,7 @@ Backend:
 
 http://localhost:8000
 
-Documentação da API:
+Documentação interativa da API:
 
 http://localhost:8000/docs
 
